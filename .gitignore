@@ -1,0 +1,3 @@
+# Claude internal state (not for version control)
+*.jsonl
+*.log
